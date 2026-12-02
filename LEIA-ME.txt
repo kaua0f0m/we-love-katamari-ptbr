@@ -1,0 +1,15 @@
+We Love Katamari REROLL+ Royal Reverie - Tradução PT-BR
+=======================================================
+
+1. Feche o jogo.
+2. Execute Instalar-WeLoveKatamari-PTBR.exe e escolha 1 (Instalar).
+3. Abra o jogo pela Steam e escolha o idioma English nas opções.
+
+Para desfazer: rode de novo e escolha 2 (Restaurar).
+
+O .exe não é assinado; se o Windows avisar, clique em "Mais informações" >
+"Executar assim mesmo". O código-fonte está em
+https://github.com/kaua0f0m/we-love-katamari-ptbr
+
+Tradução de fãs, sem fins lucrativos e sem vínculo com a Bandai Namco.
+Feita por IA (Claude Code) com revisão de kaua0f0m.
